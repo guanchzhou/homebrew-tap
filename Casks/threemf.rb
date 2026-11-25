@@ -16,13 +16,12 @@ cask "threemf" do
 
   app "threemf.app"
 
-  # Remove any unmanaged /Applications/threemf.app left behind by manual installs
-  # (drag-and-drop from a release zip, local xcodebuild output, etc.) so the
-  # subsequent install step doesn't error with "It seems there is already an App at…".
-  # On a clean upgrade flow this is a no-op because brew has already uninstalled.
-  preflight_steps do
-    remove "threemf.app", base: :appdir, recursive: true
-  end
+  uninstall quit: [
+    "com.andreymaltsev.3mf-quicklook",
+    "com.andreymaltsev.3mf-quicklook.findersync",
+    "com.andreymaltsev.3mf-quicklook.preview",
+    "com.andreymaltsev.3mf-quicklook.thumbnail",
+  ]
 
   zap trash: [
     "~/Library/Application Scripts/com.andreymaltsev.3mf-quicklook",
@@ -30,10 +29,13 @@ cask "threemf" do
     "~/Library/Application Scripts/com.andreymaltsev.3mf-quicklook.mdimporter",
     "~/Library/Application Scripts/com.andreymaltsev.3mf-quicklook.preview",
     "~/Library/Application Scripts/com.andreymaltsev.3mf-quicklook.thumbnail",
+    "~/Library/Caches/com.andreymaltsev.3mf-quicklook",
     "~/Library/Containers/com.andreymaltsev.3mf-quicklook",
     "~/Library/Containers/com.andreymaltsev.3mf-quicklook.findersync",
     "~/Library/Containers/com.andreymaltsev.3mf-quicklook.mdimporter",
     "~/Library/Containers/com.andreymaltsev.3mf-quicklook.preview",
     "~/Library/Containers/com.andreymaltsev.3mf-quicklook.thumbnail",
+    "~/Library/Preferences/com.andreymaltsev.3mf-quicklook.plist",
+    "~/Library/Saved Application State/com.andreymaltsev.3mf-quicklook.savedState",
   ]
 end
