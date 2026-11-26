@@ -10,23 +10,23 @@ class C3s < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/guanchzhou/c3s/releases/download/v0.5.1/c3s-0.5.1-darwin-arm64.tar.gz"
-      sha256 "5beb95b48995415dcdc5ba7fa698b61f7041b8c22928d0f26aa525a030616eb6"
+      url "https://github.com/guanchzhou/c3s/releases/download/v0.5.2/c3s-0.5.2-darwin-arm64.tar.gz"
+      sha256 "80dac04913bc8a33c93c6b0ebb9399e3ad2027c5d6316dadd06562422f49fb8c"
     end
     on_intel do
-      url "https://github.com/guanchzhou/c3s/releases/download/v0.5.1/c3s-0.5.1-darwin-amd64.tar.gz"
-      sha256 "d6ed9c0e0800ed036d39d769304f38c6974cc7dda307be0234e7459ed322ff81"
+      url "https://github.com/guanchzhou/c3s/releases/download/v0.5.2/c3s-0.5.2-darwin-amd64.tar.gz"
+      sha256 "93e4396768a67702aa976b5bca4b98b8f5411b936748c158bb1fd6f90c63e659"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/guanchzhou/c3s/releases/download/v0.5.1/c3s-0.5.1-linux-arm64.tar.gz"
-      sha256 "8bcd799f2e4f88e8fcce31923204b719b35f2b1991c254d43b8733be16bcb5ba"
+      url "https://github.com/guanchzhou/c3s/releases/download/v0.5.2/c3s-0.5.2-linux-arm64.tar.gz"
+      sha256 "826115a387f9eb33ee12abdf2ee7f1d28c3d59b4c5d7a19073aa96f76d8d6d33"
     end
     on_intel do
-      url "https://github.com/guanchzhou/c3s/releases/download/v0.5.1/c3s-0.5.1-linux-amd64.tar.gz"
-      sha256 "48d6d6fc36c2d349195478208e6c07023dcea8d24ef6622ae48dea31b955536e"
+      url "https://github.com/guanchzhou/c3s/releases/download/v0.5.2/c3s-0.5.2-linux-amd64.tar.gz"
+      sha256 "4b711eb1498d4494e95dc93b8abbe7c51b08f4571ae16fc4b9a9ebbdf43da2b4"
     end
   end
 
