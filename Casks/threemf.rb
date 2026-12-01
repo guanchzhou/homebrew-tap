@@ -1,6 +1,6 @@
 cask "threemf" do
-  version "1.7.0"
-  sha256 "526407c452542871f10bccf349423c8a590bfc85b58818e7f9bac8b807afa46a"
+  version "1.7.1"
+  sha256 "0ba7009f9b4e0a3466bdabedd7615446e3fe9ac7048ca8894b69441842845f88"
 
   url "https://github.com/guanchzhou/threemf/releases/download/v#{version}/threemf.zip"
   name "threemf"
